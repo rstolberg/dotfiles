@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(nvim:*)",
+      "Bash(for f in /home/rstolberg/.config/nvim/init.lua /home/rstolberg/.config/nvim/lua/config/*.lua)",
+      "Bash(do echo \"Checking $f:\")",
+      "Bash(luac:*)",
+      "Bash(done)",
+      "Bash(timeout 10 nvim:*)",
+      "Bash(NVIM_APPNAME=nvim nvim:*)",
+      "Bash(script -q -c \"timeout 5 nvim -c ''qa''\" /tmp/nvim_test.log)",
+      "Bash(cat:*)",
+      "Bash(/tmp/test.txt)",
+      "Bash(sudo pacman:*)",
+      "Bash(echo:*)",
+      "Bash(timeout 2 nvim:*)",
+      "Bash(timeout 5 nvim:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
